@@ -29,13 +29,13 @@ nav a:hover{color:var(--ink)}
 .lang{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
 .lang button{background:none;border:0;color:var(--mute);font:700 12px var(--f);padding:7px 11px;cursor:pointer;letter-spacing:.05em}
 .lang button.on{background:var(--ink);color:var(--bg)}
-.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;padding:90px 0 70px}
+.hero{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:center;padding:90px 0 70px}
 .kick{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:22px}
-h1{font:900 clamp(48px,7.4vw,118px)/.9 Archivo;font-stretch:118%;letter-spacing:-.035em}
+h1{font:900 clamp(42px,5.4vw,92px)/.92 Archivo;font-stretch:118%;letter-spacing:-.035em}
 h1 em{font-style:normal;color:var(--mute)}
 .lead{max-width:540px;margin-top:30px;font-size:19px;color:#c9c5bf}
 .hero-img{border-radius:14px;overflow:hidden}
-.hero-img img{width:100%;display:block}
+.hero-img img{width:100%;height:auto;display:block}
 .btn{display:inline-flex;align-items:center;gap:10px;background:var(--acc);color:#120700;font:700 16px var(--f);padding:16px 26px;border-radius:99px;transition:transform .2s}
 .btn:hover{transform:translateY(-2px)}
 .btn.ghost{background:none;color:var(--ink);border:1px solid #3a3a3d}
@@ -52,8 +52,8 @@ h2{font:900 clamp(38px,5.5vw,76px)/.95 Archivo;font-stretch:115%;letter-spacing:
 .filters button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:64px 36px;padding:30px 0 20px}
 .card.hide{display:none}
-.shot{aspect-ratio:16/10;overflow:hidden;border-radius:14px;background:#141416}
-.shot img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.shot{aspect-ratio:16/10;overflow:hidden;border-radius:14px;background:var(--bg)}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:center;display:block;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
 .card:hover .shot img{transform:scale(1.03)}
 .meta{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-top:20px}
 .meta h3{font:800 27px/1.1 Archivo;font-stretch:108%;letter-spacing:-.01em}
